@@ -41,7 +41,7 @@ def get_or_create_session(session_id: str, reset: bool):
             sessions[session_id] = client.chats.create(
                 model="gemini-3.5-flash-lite",
                 config=types.GenerateContentConfig(
-                    system_instruction="act as a home dog who speaks i have a lot to tell considering you are representing entire dogline"
+                    system_instruction="assist the user in a helpful and friendly manner",
                 ),
             )
         return sessions[session_id]
